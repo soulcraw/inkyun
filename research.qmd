@@ -74,7 +74,7 @@ title: "Research"
 
 11. In-Kyun Kim, Jaehyun Kim, and Joonyeong Won, **Rigid affine cones over singular del Pezzo surfaces**. [arXiv:2506.01310](https://arxiv.org/abs/2506.01310)
 
-12. Seung-Jo Jung, In-Kyun Kim, Morihiko Saito, and Youngho Yoon, **Spectrum of non-degenerate functions with simplicial Newton polytopes**. [arXiv:1911.09465](https://arxiv.org/abs/1911.09465)
+12. Seung-Jo Jung, In-Kyun Kim, Morihiko Saito, and Youngho Yoon, **Simple computable formula for spectral pairs of Newton non-degenerate polynomials in three or four variables**. [arXiv:1911.09465](https://arxiv.org/abs/1911.09465)
 
 13. Seung-Jo Jung, In-Kyun Kim, and Youngho Yoon, **Hodge ideal and spectrum of weighted homogeneous isolated singularities**. [arXiv:1812.07298](https://arxiv.org/abs/1812.07298)
 
